@@ -12,10 +12,10 @@ Zero external CDN dependencies: ships the Tailwind v3 preset, base CSS tokens/co
 
 ## Usage in an app
 
-Install from a GitHub tag:
+Install from a GitHub tag tarball (works cleanly in Docker `npm ci` without `git` or SSH keys):
 
 ```bash
-npm install --save-dev github:Amnyzix/local-suite-ui#v1.0.0
+npm install --save-dev https://github.com/local-suite/local-suite-ui/archive/refs/tags/v1.0.0.tar.gz
 ```
 
 Configure `tailwind.config.js`:
@@ -64,4 +64,4 @@ copyFonts('public/assets/fonts');
 
 1. Edit `local-suite-ui`, run `npm test`.
 2. Commit, push, and create a new Git tag (for example `v1.1.0`).
-3. Bump `#v1.0.0` to `#v1.1.0` in each app's `package.json`, run `npm install`, rebuild, and push.
+3. Bump `v1.0.0` to `v1.1.0` in each app's `package.json` tarball URL, run `npm install`, rebuild, and push.
