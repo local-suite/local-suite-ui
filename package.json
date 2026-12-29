@@ -1,0 +1,37 @@
+{
+  "name": "local-suite-ui",
+  "version": "1.0.0",
+  "description": "Shared design system (Tailwind preset, base CSS, local offline variable fonts) for the Local Suite apps.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "./tailwind.preset.cjs",
+  "style": "./styles/base.css",
+  "exports": {
+    ".": "./tailwind.preset.cjs",
+    "./tailwind-preset": "./tailwind.preset.cjs",
+    "./tailwind.preset.cjs": "./tailwind.preset.cjs",
+    "./base.css": "./styles/base.css",
+    "./styles/base.css": "./styles/base.css",
+    "./copy-fonts": "./scripts/copy-fonts.cjs",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "local-suite-copy-fonts": "./scripts/copy-fonts.cjs"
+  },
+  "files": [
+    "tailwind.preset.cjs",
+    "styles",
+    "scripts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource-variable/jetbrains-mono": "^6.0.0",
+    "@fontsource-variable/newsreader": "^6.0.0"
+  }
+}
